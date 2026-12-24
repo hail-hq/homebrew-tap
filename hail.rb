@@ -5,21 +5,21 @@
 class Hail < Formula
   desc "Give your AI agent a voice, a phone number, and an inbox (CLI)"
   homepage "https://hail.so"
-  version "0.58.0"
+  version "0.58.1"
   license "AGPL-3.0-or-later"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hail-hq/hail/releases/download/v0.58.0/hail_0.58.0_darwin_amd64.tar.gz"
-      sha256 "5128c103140388ae5330b1c61ee8c32b8a0390fc160d02fa5bea480bd595e2f8"
+      url "https://github.com/hail-hq/hail/releases/download/v0.58.1/hail_0.58.1_darwin_amd64.tar.gz"
+      sha256 "17b7075a355244cced12ec1680d04514979585df76a6d8331497dab46daefaab"
 
       define_method(:install) do
         bin.install "hail"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hail-hq/hail/releases/download/v0.58.0/hail_0.58.0_darwin_arm64.tar.gz"
-      sha256 "a506cdf7a08127f449e13e53b2a8b8b33b0cba2d29d3ac4a9e0f04eb8179d88a"
+      url "https://github.com/hail-hq/hail/releases/download/v0.58.1/hail_0.58.1_darwin_arm64.tar.gz"
+      sha256 "67c43b539a3d6598665a72fce19c915ffdec1ad96634c0938ab47dd70a60dda1"
 
       define_method(:install) do
         bin.install "hail"
@@ -29,15 +29,15 @@ class Hail < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hail-hq/hail/releases/download/v0.58.0/hail_0.58.0_linux_amd64.tar.gz"
-      sha256 "de61d777cd3dd1cea772242b242594b8718f3573fc8cdb422c2b289c676fc747"
+      url "https://github.com/hail-hq/hail/releases/download/v0.58.1/hail_0.58.1_linux_amd64.tar.gz"
+      sha256 "a974ad09eea50e0bb63aa4e6f9ed3e16eec682a6c385344d06c08275694c2fcf"
       define_method(:install) do
         bin.install "hail"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hail-hq/hail/releases/download/v0.58.0/hail_0.58.0_linux_arm64.tar.gz"
-      sha256 "a5cdbe209b386e3b893847b8234f2a7675af9fd9c87ba08d15713522bd38adbe"
+      url "https://github.com/hail-hq/hail/releases/download/v0.58.1/hail_0.58.1_linux_arm64.tar.gz"
+      sha256 "f3ba2fcbc5264952e04cc175cfe336e6653599dc77fee5f7dc920d52c1dc6494"
       define_method(:install) do
         bin.install "hail"
       end
